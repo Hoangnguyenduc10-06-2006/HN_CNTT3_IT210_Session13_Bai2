@@ -1,0 +1,3 @@
+Hibernate bắt buộc phải có @Id vì mỗi entity cần một khóa chính để định danh duy nhất từng bản ghi trong database. Nếu không có @Id, Hibernate không biết phân biệt các đối tượng, không thể thực hiện các thao tác như update, delete hay quản lý trạng thái (persistent, detached), nên sẽ không hoạt động được.
+
+Để cấu hình tên bảng trong database khác với tên class trong Java, sử dụng annotation @Table(name = "ten_bang") đặt trên class entity. Ví dụ: @Entity @Table(name = "medicines") thì class Medicine sẽ ánh xạ tới bảng medicines trong database.
